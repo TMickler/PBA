@@ -1,10 +1,58 @@
-body { font-family: "Times New Roman", serif; background: #fff; color: #000; max-width: 680px; margin: 0 auto; padding: 16px; }
-header { text-align: center; }
-header img { max-width: 200px; }
-header h1 { margin: 8px 0; }
-header a { color: #000; text-decoration: none; }
-nav { text-align: center; margin: 12px 0; }
-img { max-width: 100%; height: auto; }
-figure { margin: 32px 0; text-align: center; }
-figcaption { margin-top: 6px; }
-footer { text-align: center; font-size: 0.9em; margin-top: 40px; }
+/* Colors and fonts taken from her Squarespace site */
+:root {
+  --bg: #fdfafa;
+  --lavender: #e0d0f5;
+  --teal: #62938a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: #000; font-family: "Inter", sans-serif; font-size: 15px; line-height: 1.6; }
+a { color: #000; }
+img { display: block; max-width: 100%; height: auto; }
+
+/* header */
+header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 20px 5vw; background: #fff; }
+header .logo img { height: 70px; width: auto; }
+nav a { margin-left: 22px; text-decoration: none; font-size: 15px; }
+nav a:hover { text-decoration: underline; }
+@media (max-width: 700px) {
+  header { flex-direction: column; }
+  nav a { margin: 0 9px; }
+}
+
+main { max-width: 1100px; margin: 0 auto; padding: 40px 5vw; }
+h1, h2, h3 { font-family: "Anton", sans-serif; font-weight: 400; letter-spacing: .01em; }
+h1 { font-size: 40px; text-align: center; margin: 10px 0 40px; }
+h3 { font-size: 26px; margin: 0 0 8px; }
+h3 i { font-style: normal; }
+
+/* home: picture wall */
+.masonry { columns: 2; column-gap: 18px; }
+.masonry img { width: 100%; margin-bottom: 18px; break-inside: avoid; }
+@media (max-width: 500px) { .masonry { columns: 1; } }
+
+/* home: "News, etc." band */
+.band { margin: 40px -5vw 0; padding: 70px 5vw; text-align: center; background: #2a1a24; color: #fff; }
+.band-name { font-family: "Anton", sans-serif; font-size: 34px; color: var(--lavender); margin: 0; }
+.band h2 { font-size: 34px; margin: 0 0 10px; }
+.button { display: inline-block; padding: 12px 26px; background: var(--lavender); color: #000; text-decoration: none; }
+.home main { padding-bottom: 0; }
+
+/* project galleries */
+.project { margin-bottom: 70px; }
+.project p { max-width: 760px; margin: 0 0 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 20px; }
+.grid img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+
+/* single paintings */
+.canvases { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 40px; }
+.canvases figure { margin: 0; }
+.canvases figcaption { margin-top: 10px; }
+.canvases figcaption i { font-family: "Anton", sans-serif; font-style: normal; font-size: 20px; }
+
+/* about + contact */
+.text { max-width: 700px; margin: 0 auto 40px; }
+.center { text-align: center; }
+.wide { width: 100%; max-width: 900px; margin: 0 auto; }
+
+footer { text-align: center; padding: 50px 20px; background: #fff; margin-top: 40px; }
+.footlogo { height: 60px; width: auto; margin: 0 auto 10px; }
